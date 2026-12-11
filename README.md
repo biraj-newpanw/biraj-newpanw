@@ -16,19 +16,6 @@ I'm learning programming and web development, and building small projects along 
 
 <br>
 
-## Tech Stack
-
-<img src="https://img.shields.io/badge/C-0c0e13?style=flat-square&logo=c&logoColor=7aa2ff&labelColor=0c0e13&color=1f2330" />
-<img src="https://img.shields.io/badge/Python-0c0e13?style=flat-square&logo=python&logoColor=7aa2ff&labelColor=0c0e13&color=1f2330" />
-<img src="https://img.shields.io/badge/JavaScript-0c0e13?style=flat-square&logo=javascript&logoColor=7aa2ff&labelColor=0c0e13&color=1f2330" />
-<img src="https://img.shields.io/badge/HTML5-0c0e13?style=flat-square&logo=html5&logoColor=7aa2ff&labelColor=0c0e13&color=1f2330" />
-<img src="https://img.shields.io/badge/CSS3-0c0e13?style=flat-square&logo=css3&logoColor=7aa2ff&labelColor=0c0e13&color=1f2330" />
-<img src="https://img.shields.io/badge/Git-0c0e13?style=flat-square&logo=git&logoColor=7aa2ff&labelColor=0c0e13&color=1f2330" />
-<img src="https://img.shields.io/badge/GitHub-0c0e13?style=flat-square&logo=github&logoColor=7aa2ff&labelColor=0c0e13&color=1f2330" />
-<img src="https://img.shields.io/badge/Netlify-0c0e13?style=flat-square&logo=netlify&logoColor=7aa2ff&labelColor=0c0e13&color=1f2330" />
-
-<br>
-
 ## GitHub Stats
 
 <div align="center">
